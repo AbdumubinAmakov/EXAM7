@@ -1,0 +1,15 @@
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\bin\Debug\net10.0\Infrastructure.deps.json
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\bin\Debug\net10.0\Infrastructure.dll
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\bin\Debug\net10.0\Infrastructure.pdb
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\bin\Debug\net10.0\Domain.dll
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\bin\Debug\net10.0\Domain.pdb
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastr.15EFFBFE.Up2Date
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastructure.dll
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\refint\Infrastructure.dll
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\Infrastructure.pdb
+D:\2025-2026\Softclub\KursiCsharp\3-ум МОҲ\EXAMIN\EXAM_7\Infrastructure\obj\Debug\net10.0\ref\Infrastructure.dll

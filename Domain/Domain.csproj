@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="DTOs\" />
+    <Folder Include="DTOs\Dashboard\" />
+    <Folder Include="DTOs\Product\" />
+    <Folder Include="DTOs\Sale\" />
+    <Folder Include="DTOs\StockAdjustment\" />
+    <Folder Include="DTOs\Supplier\" />
+  </ItemGroup>
+</Project>
